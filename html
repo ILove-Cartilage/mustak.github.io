@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>home</title>
+  <style>
+    :root {
+      --bg: #0b1426;
+      --card: #12203a;
+      --text: #e6edf7;
+      --muted: #8fa3bf;
+      --accent: #4da3ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 48px 20px; }
+    h1 { margin: 0 0 8px; font-size: 2rem; }
+    h2 { margin-top: 48px; color: var(--accent); font-size: 1.1rem;
+         text-transform: uppercase; letter-spacing: 0.08em; }
+    p { color: var(--muted); }
+    a { color: var(--accent); }
+    .card {
+      background: var(--card);
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 14px;
+    }
+    .card h3 { margin: 0 0 4px; color: var(--text); }
+    .card p { margin: 0 0 8px; }
+    .tags span {
+      display: inline-block;
+      font-size: 0.8rem;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      border-radius: 999px;
+      padding: 1px 10px;
+      margin-right: 6px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>me</h1>
+    <p>Third year Engineering Physics student, currently working on a data acquisition system for a Nuclear Detector</p>
+
+    <h2>Projects</h2>
+    <div class="card">
+      <h3>Radon counter DAQ</h3>
+      <p>Data acquisition for a radon counter: SiPM detector, LoRa link, CSV logging, live graphs.</p>
+      <div class="tags"><span>MicroPython</span><span>Pico 2W</span><span>Flask</span></div>
+    </div>
+
+    <h2>Working on now</h2>
+    <div class="card">
+      <p>Nothing at the moment</p>
+    </div>
+
+    <h2>Notes</h2>
+    <div class="card">
+      <p>Thoughts on my courses will go here.</p>
+    </div>
+
+    <h2>Contact</h2>
+    <p><a href="https://github.com/yourusername">GitHub</a></p>
+  </main>
+</body>
+</html>
